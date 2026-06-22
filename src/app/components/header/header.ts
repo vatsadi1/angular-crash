@@ -1,0 +1,21 @@
+import { Component, signal } from '@angular/core';
+ import {Button} from  '../button/button'
+
+@Component({
+  selector: 'app-header',
+  imports: [Button],
+  standalone: true,
+  templateUrl: './header.html',
+  styleUrl: './header.css',
+})
+export class Header {
+  protected readonly title = signal('Task-Tracker');
+
+  toggleAddTask(){
+    console.log( "Toggled")
+  }
+// toggleSubTask(){
+//   console.log( "SubToggled")
+// }
+
+}
